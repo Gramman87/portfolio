@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
+import Link from "next/link";
 import { ChevronDown } from "lucide-react";
 
 const links = ["About", "Why Me", "Projects", "Skills", "Experience", "Contact"];
@@ -33,7 +34,7 @@ export default function Nav() {
       }`}
     >
       <div className="max-w-6xl mx-auto px-6 flex items-center justify-between">
-        <a href="/" className="text-sm font-bold tracking-widest text-white uppercase">GA</a>
+        <Link href="/" className="text-sm font-bold tracking-widest text-white uppercase">GA</Link>
 
         <ul className="hidden md:flex items-center gap-8">
           {links.map((l) => (

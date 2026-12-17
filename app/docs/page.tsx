@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -48,7 +49,7 @@ export default function DocsIndex() {
     <div className="min-h-screen bg-[#0a0a0f] text-white">
       <header className="border-b border-white/[0.06] px-6 py-4">
         <div className="max-w-3xl mx-auto flex items-center justify-between">
-          <a href="/" className="text-sm font-bold tracking-widest text-white uppercase">GA</a>
+          <Link href="/" className="text-sm font-bold tracking-widest text-white uppercase">GA</Link>
           <span className="text-xs text-gray-500">Private docs index</span>
         </div>
       </header>
