@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 export default function Resume() {
   return (
     <ResumeDoc
-      locationLine="Based in Evergreen, CO · open to relocation"
+      locationLine="Based in Evergreen, CO · active U.S. Secret clearance · remote and travel-ready"
       summary="Full-stack software engineer with nearly 5 years building Java/Spring Boot services, REST APIs, and web front ends at Accenture Federal Services and Modius. Cut deployment time from 25 to 15 minutes by parallelizing and caching GitLab CI/CD pipelines, and acts as Scrum Master for a 5-person team. Built and shipped Flightplan, a release-roadmap and audit tool for a 19-team program. Builds agentic AI applications on Claude as personal projects, from MCP servers and tool-calling agents to sub-agent orchestration and streaming UIs, each open-source with tests and CI. Before software, 13+ years in pre-construction, scoping and pricing $5M to $85M projects with owners and executives."
       strengths={[
         "Backend: Java 21, Spring Boot, REST APIs, modular monolith architecture, service decomposition design, systems integration, SQL",
