@@ -1,3 +1,4 @@
+import Link from "next/link";
 import PrintButton from "@/components/PrintButton";
 
 const experience = [
@@ -62,7 +63,7 @@ export default function ResumeDoc({
     <div className="min-h-screen bg-[#0a0a0f] text-white">
       <header className="border-b border-white/[0.06] px-6 py-4 print:hidden">
         <div className="max-w-4xl mx-auto flex items-center justify-between">
-          <a href="/" className="text-sm font-bold tracking-widest text-white uppercase">GA</a>
+          <Link href="/" className="text-sm font-bold tracking-widest text-white uppercase">GA</Link>
           <PrintButton />
         </div>
       </header>

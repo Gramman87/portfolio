@@ -1,3 +1,4 @@
+import Link from "next/link";
 import PrintButton from "@/components/PrintButton";
 
 export default function LetterDoc({
@@ -12,7 +13,7 @@ export default function LetterDoc({
       {/* Nav bar */}
       <header className="border-b border-white/[0.06] px-6 py-4 print:hidden">
         <div className="max-w-3xl mx-auto flex items-center justify-between">
-          <a href="/" className="text-sm font-bold tracking-widest text-white uppercase">GA</a>
+          <Link href="/" className="text-sm font-bold tracking-widest text-white uppercase">GA</Link>
           <PrintButton />
         </div>
       </header>
