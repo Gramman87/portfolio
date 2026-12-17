@@ -64,7 +64,7 @@ export const projects: Project[] = [
     color: "from-rose-500 to-pink-600",
     highlight: "Agentic HR System",
     link: "https://hr-agentic-workflow.vercel.app",
-    github: null,
+    github: "https://github.com/Gramman87/hr-agentic-workflow",
   },
   {
     title: "RAG Knowledge Agent",

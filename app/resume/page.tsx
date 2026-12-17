@@ -21,7 +21,7 @@ export default function Resume() {
       aiWork={[
         "Spring Boot MCP Agent (github.com/Gramman87/spring-mcp-agent): a Java 21 service that publishes a tool registry as an MCP server over Streamable HTTP and runs a streaming Claude agent on the same tools behind a React UI, with a JUnit suite and CI checks against both the Java and TypeScript MCP clients.",
         "Portfolio Analyst Sub-Agent System (github.com/Gramman87/fs-analyst-agent): a Python finance workflow where a lead agent dispatches to three specialist sub-agents running concurrently. Portfolio math runs in code rather than in the model, malformed requests are rejected before they spend anything, and an LLM-as-judge harness scores routing, coverage, and quality on test cases.",
-        "HR Operations Agent: a tool-calling agent over a fictional company's HR data (employees, departments, PTO, policies) with 8 tools. Tool errors go back to the model instead of failing the request, and tests check every tool's numbers against the data directly.",
+        "HR Operations Agent (github.com/Gramman87/hr-agentic-workflow): a tool-calling agent over a fictional company's HR data (employees, departments, PTO, policies) with 8 tools. Tool errors go back to the model instead of failing the request, and tests check every tool's numbers against the data directly.",
         "SaaS Analytics Dashboard and MCP Web Agent (github.com/Gramman87/fde-dashboard, mcp-web): streamed model answers over business data, AI insight cards validated before the UI renders them, labelled rule-based fallbacks, input limits, and an Origin check on the MCP endpoint.",
       ]}
     />
